@@ -1,0 +1,2 @@
+# Resources
+* [Spark GraphX in Action](https://manning.com/books/spark-graphx-in-action) by Michael S. Malak and Robin East (Manning Publications). [Chapter 1](https://manning-content.s3.amazonaws.com/download/4/442be53-a723-4be9-8139-6d4adf5a5f59/SparkGraphXinA_MEAP_ch1.pdf)
